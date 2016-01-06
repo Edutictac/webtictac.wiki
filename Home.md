@@ -9,6 +9,7 @@ Descarrégat GIT des dels repositoris
 Instal·la l'etidor web `atom`
 
     $ sudo apt-get install atom
+[https://atom.io/](https://atom.io/)
 
 Clona el repositori
 
