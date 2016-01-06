@@ -1,5 +1,7 @@
 # Benvingut a la wiki del projecte
 
+> **Recorda** aprendre GIT no és gens fàcil al principi, cal que tingues paciència i vages fent a poc a poc
+
 ### Descarrégat GIT des dels repositoris
 
     $ sudo apt-get install git
