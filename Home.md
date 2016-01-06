@@ -2,23 +2,23 @@
 
 > **Recorda** aprendre GIT no és gens fàcil al principi, cal que tingues paciència i vages fent a poc a poc
 
-### Descarrégat GIT des dels repositoris
+Descarrégat GIT des dels repositoris
 
     $ sudo apt-get install git
 
-### Instal·la l'etidor web `atom`
+Instal·la l'etidor web `atom`
 
     $ sudo apt-get install atom
 
-### Clona el repositori
+Clona el repositori
 
     $ git clone https://github.com/Edutictac/webtictac.git
 
-### Actualitza el repositori local des del repositori remot
+Actualitza el repositori local des del repositori remot
 
     $ git pull
 
-### Edita amb `atom` el repositori
+Edita amb `atom` el repositori
 
     $ atom
 
@@ -36,3 +36,15 @@ Puja els canvis a GITHub
 
 Ja està tot compartit
 
+### Generar claus públiques i privades
+
+    $ ssh-keygen -t rsa
+
+Ens genera un parell d'arxius:
+
+> Clau privada: ~/.ssh/id_rsa
+> Clau pública: ~/.ssh/id_rsa.pub
+
+Podem llistar la nostra clau pública
+
+   $ cat ~/.ssh/id_rsa.pub
