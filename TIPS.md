@@ -1,6 +1,6 @@
 # Trucs
 
-## Clonar totes les branques del repositori remot a GITHub (origin)
+## 1. Clonar totes les branques del repositori remot a GITHub (origin)
 
 Quan clonem un repositori sols es clona la branca **master** si volem clonar altres branques com ara la branca **gh-pages** on roman el blog del projecte cal executar aquest comandament:
 
