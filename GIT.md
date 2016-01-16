@@ -15,6 +15,8 @@ Clona el repositori
 
 Actualitza el repositori local des del repositori remot
 
+[Torna a l'inici](Home)
+
     $ git pull
 
 Edita amb `atom` el repositori
