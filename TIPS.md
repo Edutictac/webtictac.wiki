@@ -15,3 +15,5 @@ Per veure en quina branca ens trobem caldrà escriure:
     $ git branch
 
 La branca en la qual estem eixirà marcada amb un asterisc.
+
+[Torna a l'inici](Home)
