@@ -37,3 +37,4 @@ Puja els canvis a GITHub
 
 Ja està tot compartit
 
+[Torna a l'inici](Home)
