@@ -200,3 +200,5 @@ Si es vol preveure els canvis, en local,  abans de fer el commit i pujar-ho a GI
 ```
 $ jekyl serve
 ```
+
+[Torna a l'inici](Home)
