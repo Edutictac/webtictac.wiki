@@ -2,6 +2,10 @@
 
 > **Recorda** aprendre GIT no és gens fàcil al principi, cal que tingues paciència i vages fent a poc a poc
 
+
+**Ací trobaràs un camí per iniciar-te en GIT, en GITHub, en Jekyll i molt més...**
+
+
 Descarrégat GIT des dels repositoris
 
     $ sudo apt-get install git
